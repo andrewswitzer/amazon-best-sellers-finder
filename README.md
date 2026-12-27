@@ -6,7 +6,9 @@
 
 [<img src="https://storage.googleapis.com/web-dev-uploads/image/WlD8wC6g8khYWPJUsQceQkhXSlv1/UV4C4ybeBTsZt43U4xis.png" alt="Available in the Chrome Web Store" height="58">](https://chromewebstore.google.com/detail/amazon-best-sellers-finde/aejjhfjgodkggjoeacdcgghjjegkaeoi)
 
-A Chrome browser extension that detects the category you're browsing on Amazon and gives you a one-click shortcut to the Best Sellers list for that category — with your Amazon Associates affiliate tag built in.
+A Chrome browser extension that detects the category you're browsing on Amazon and gives you a one-click shortcut to the Best Sellers list for that category.
+
+**Affiliate disclosure:** The Amazon links this extension opens carry the author's Amazon Associates affiliate tag. As an Amazon Associate, the author earns from qualifying purchases made through those links, at no extra cost to you.
 
 > **Note:** This repo intentionally contains **two related-but-separate tools** that both work with Amazon Best Sellers data:
 > 1. A **Chrome extension** (documented first — the main project) that helps you *navigate to* Best Sellers pages
@@ -19,7 +21,7 @@ A Chrome browser extension that detects the category you're browsing on Amazon a
 - 📊 Floating **"Best Sellers" button** on Amazon search and product pages
 - 🔍 Automatically detects the category/browse node from the page
 - 🔗 Opens the exact Best Sellers list for that category in a new tab
-- 💰 All links include your Amazon Associates affiliate tag
+- 💰 All links include the author's Amazon Associates affiliate tag
 - 🪟 Extension popup also shows a quick link from the toolbar icon
 
 ## How to Load in Chrome (Developer Mode)
@@ -85,5 +87,10 @@ amazon-bestsellers/
 │   └── amazon_scrape.py    # Standalone Python scraper (see section below)
 ├── store-assets/       # Chrome Web Store listing copy, privacy policy, promo tile, screenshots
 ├── .gitignore
+├── LICENSE             # MIT license
 └── README.md
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
